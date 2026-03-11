@@ -10,6 +10,10 @@ I build developer tools — Chrome extensions, VS Code extensions, APIs, and CLI
 | [Tab Suspender Pro](https://github.com/chraphouse/tab-suspender-pro) | Native tab suspension via `chrome.tabs.discard()`. Saves memory. |
 | [Focus Mode](https://github.com/chraphouse/focus-mode) | Pomodoro timer + distraction blocker with `declarativeNetRequest`. |
 | [Color Picker Pro](https://github.com/chraphouse/color-picker-pro) | EyeDropper API color picker. HEX/RGB/HSL, history, manual input. |
+| [Regex Tester Pro](https://github.com/chraphouse/regex-tester-pro) | Live regex testing, capture groups, find & replace, cheatsheet. |
+| [Page Ruler Pro](https://github.com/chraphouse/page-ruler-pro) | Pixel ruler, element inspector (dimensions, fonts, colors). |
+| [Lorem Generator Pro](https://github.com/chraphouse/lorem-generator-pro) | Lorem ipsum, random names, emails, phones, addresses, UUIDs. |
+| [DevTools Encoder](https://github.com/chraphouse/devtools-encoder) | Base64/URL/HTML/Hex encode-decode, JWT decoder, SHA/MD5 hash. |
 
 #### APIs
 | API | Description |
