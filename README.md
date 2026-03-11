@@ -1,6 +1,6 @@
 ### Hey, I'm Adam 👋
 
-I build developer tools — Chrome extensions, VS Code extensions, and CLI utilities.
+I build developer tools — Chrome extensions, VS Code extensions, APIs, and CLI utilities.
 
 #### Chrome Extensions (Manifest V3)
 | Extension | Description |
@@ -10,6 +10,16 @@ I build developer tools — Chrome extensions, VS Code extensions, and CLI utili
 | [Tab Suspender Pro](https://github.com/chraphouse/tab-suspender-pro) | Native tab suspension via `chrome.tabs.discard()`. Saves memory. |
 | [Focus Mode](https://github.com/chraphouse/focus-mode) | Pomodoro timer + distraction blocker with `declarativeNetRequest`. |
 | [Color Picker Pro](https://github.com/chraphouse/color-picker-pro) | EyeDropper API color picker. HEX/RGB/HSL, history, manual input. |
+
+#### APIs
+| API | Description |
+|-----|-------------|
+| [Text Tools API](https://github.com/chraphouse/text-tools-api) | Word count, readability (Flesch-Kincaid), keywords, sentiment, summarize. |
+| [QR Code API](https://github.com/chraphouse/qr-code-api) | QR generator — PNG/SVG/WebP, WiFi QR, vCard, batch, logo overlay. |
+| [Password Generator API](https://github.com/chraphouse/password-generator-api) | Passwords, passphrases, PINs, UUIDs, tokens, strength checker. |
+| [URL Tools API](https://github.com/chraphouse/url-tools-api) | Parse, validate, shorten, Open Graph preview, encode/decode. |
+| [Color Utils API](https://github.com/chraphouse/color-utils-api) | Convert colors, palettes, WCAG contrast, gradients, color blindness sim. |
+| [Hash & Crypto API](https://github.com/chraphouse/hash-utils-api) | MD5/SHA/SHA3, HMAC, PBKDF2, AES-256-GCM encrypt/decrypt, base64/hex. |
 
 #### VS Code Extensions
 | Extension | Description |
